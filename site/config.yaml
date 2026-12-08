@@ -7,7 +7,7 @@ disableKinds:
   - RSS
 
 mediaTypes:
-  text/netlify-headers:
+  text/http-headers:
     suffixes:
       - ""
 
@@ -15,7 +15,7 @@ outputFormats:
   headers:
     baseName: _headers
     isPlainText: true
-    mediaType: text/netlify-headers
+    mediaType: text/http-headers
     notAlternative: true
     root: true
 
